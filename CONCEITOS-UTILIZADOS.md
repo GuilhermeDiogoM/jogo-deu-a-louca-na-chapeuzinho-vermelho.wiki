@@ -12,15 +12,11 @@ A colisão será aplicada principalmente durante os confrontos entre Boingo e os
 ## Physics material 
 O Physics Material será aplicado a determinados objetos presentes no cenário para alterar seu comportamento durante as interações físicas. Um exemplo será a utilização de um material com maior elasticidade em objetos que possam ser atingidos por Boingo, fazendo com que eles ricocheteiem ao colidir com o personagem ou com outras superfícies.
 
-# RayCast
-  Durante a fase no bondinho na terceira cena, o Raycast será incorporado na classe Bondinho, que existe apenas para essa finalidade,
-assim detectando a distancia entre o avatar, que ira aumentar caso ele caia, ou diminuir, caso o jogador consiga se aproximar 
-entre o avatar e o bonde. Assim, se o coelho cair ele se afastara o suficiente para atingir a 
-condição de derrota, enquanto caso se aproxime o suficiente, Boingo deslizara até o camburão e 
-o jogo será terminado
+## RayCast
+  Durante a fase no bondinho na terceira cena, o Raycast será incorporado na classe Bondinho, assim detectando a distância entre o avatar, que irá aumentar caso ele caia, ou diminuir, caso o jogador consiga se aproximar entre o avatar e o bonde. Assim, se o coelho cair, ele se afastará o suficiente para atingir a condição de derrota, enquanto caso se aproxime o suficiente, Boingo deslizará até o camburão e o jogo será terminado.
 
 # ILUMINAÇÂO
- Ao todo serão usados três tipos de luz: Directional Light, Point Light e Spotlight
+ Ao todo serão usados três tipos de luz: Directional Light, Point Light e Spotlight.
 
 ## Directional Light
  O Directional Light será usado para iluminar o menu e os créditos. a câmera do jogador vai 
