@@ -27,15 +27,22 @@ que o porco anotou os relatos das testemunhas, sendo essa uma forma de contextua
 a cena e os jogadores que desconhecem o filme simultaneamente.
 
 <img width="461" height="663" alt="images" src="https://github.com/user-attachments/assets/f5f29f2c-7291-458a-91bf-6e39745c9a14" />
+<img width="1280" height="720" alt="Slide2" src="https://github.com/user-attachments/assets/05bff694-1515-4bb3-9ef5-011cd4130491" />
 
 Quando o jogador enfim foge da casa ele é transportado para a terceira cena após uma
 pequena animação de Chapeuzinho assistindo a sua fuga. A terceira cena contem um
 sistema de vidas, na qual se o jogador perder será transportado para o menu, e durante
 ela ele terá de enfrentar dois desafios desafios: derrotar a campeã de caratê lhe
-acertando 5 vezes, e depois, tentar alcançar-lhe-á  enquanto desvia de pássaros
+acertando 5 vezes.
+
+ Ainda na fena 3, o jo
+
+<img width="1280" height="720" alt="Slide3" src="https://github.com/user-attachments/assets/ca92377d-7553-4b16-b8f3-b7756971eea6" />
 
 A ultima cena são os créditos, nas quais estão inseridos os nomes dos criadores do
 jogo, o filme na qual o jogo se passa e os jogos de onde as mecânicas foram inspiradas
+
+
 
 
 
