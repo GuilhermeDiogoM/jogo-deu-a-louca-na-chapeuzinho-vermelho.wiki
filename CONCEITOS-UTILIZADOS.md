@@ -1,4 +1,4 @@
-# MOVIMENTAÇÃO DO AVATAR E da CÂMERA
+# MOVIMENTAÇÃO DO AVATAR E DA CÂMERA
  As movimentação do avatar pelo cenário poderá ser feita tanto pelas teclas de setas quanto pelas das letras "A", "S", "D" e "W" (para a esquerda, trás, direita e frente respectivamente). A movimentação da câmera utilizará o mouse e as interações.
  O botão esquerdo do mouse poderá ser utilizado para interagir com o menu principal e assim iniciar o jogo, além de poder ser usado para, em certos momentos, interagir com objetos e atacar.
 # CONCEITOS DE FÍSICA
