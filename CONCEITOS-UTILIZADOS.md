@@ -1,5 +1,5 @@
-## MOVIMENTAÇÃO DO AVATAR E DA CÂMERA
- As movimentação do avatar pelo cenário poderá ser feita tanto pelas teclas de setas quanto pelas das letras "A", "S", "D" e "W" (para a esquerda, trás, direita e frente respectivamente). A movimentação da câmera utilizará o mouse e as interações.
+## Movimentação do avatar e da câmera
+ A movimentação do avatar pelo cenário poderá ser feita tanto pelas teclas de setas quanto pelas das letras "A", "S", "D" e "W" (para a esquerda, trás, direita e frente respectivamente). A movimentação da câmera utilizará o mouse e as interações.
  O botão esquerdo do mouse poderá ser utilizado para interagir com o menu principal e assim iniciar o jogo, além de poder ser usado para, em certos momentos, interagir com objetos e atacar.
 
 ## CONCEITOS DE FÍSICA
@@ -33,7 +33,7 @@ das lamparinas do covil, proporcionando uma iluminação eficiente e realista.
 ## Point Light
  Abaixo do avatar o point light servirá para destacar o coelho do cenário e não limitar a visão do jogador pelos Spotlights.
 
-# Orientação a objetos:
+## Orientação a objetos:
   O jogo terá três classes principais: Bonde(), Coelho(), o personagem controlado pelo jogador, e Chapeuzinho(), a personagem que vai lutar com o jogador na cena três. <br>
   A classe chapeuzinho terá os atributos int vida e Vector3 posicao e os métodos Vector3 andar(), int atacar()  e int perderVidas(). A classe coelho herdará todos os atributos e métodos de Chapeuzinho(), além de ter os atributo int estiloJogo e bool jogavel e os métodos int trocarEstilo(), Vector3 voltarMenu() Vector3 irCreditos(). <br>
   Os atributos e métodos exclusivos do Coelho tem apenas por objetivo alternar entre os diferentes tipos de cenários, animações e transições de cenas. 
