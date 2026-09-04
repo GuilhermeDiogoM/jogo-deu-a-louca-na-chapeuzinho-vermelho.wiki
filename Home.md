@@ -26,6 +26,8 @@ pelas outras personagens. Durante esse processo o jogador poderá ler a pranchet
 que o porco anotou os relatos das testemunhas, sendo essa uma forma de contextualizar
 a cena e os jogadores que desconhecem o filme simultaneamente.
 
+<img width="461" height="663" alt="images" src="https://github.com/user-attachments/assets/f5f29f2c-7291-458a-91bf-6e39745c9a14" />
+
 Quando o jogador enfim foge da casa ele é transportado para a terceira cena após uma
 pequena animação de Chapeuzinho assistindo a sua fuga. A terceira cena contem um
 sistema de vidas, na qual se o jogador perder será transportado para o menu, e durante
