@@ -35,7 +35,12 @@ sistema de vidas, na qual se o jogador perder será transportado para o menu, e 
 ela ele terá de enfrentar dois desafios desafios: derrotar a campeã de caratê lhe
 acertando 5 vezes.
 
- Ainda na fena 3, o jo
+<img width="1280" height="720" alt="Slide5" src="https://github.com/user-attachments/assets/7f722165-35a2-40b6-bffe-71f9178b8c1a" />
+
+ No filme, assim que chapeuzinho é derrotada ela é amarrada em um bondinho cheio de
+dinamite. Nesse instante, outros personagens do filme adentram a cena, como a Vovozinha, 
+que desliza pelo bondinho para alcançar sua neta. O jogo adaptou essa cena adicionando
+pássaros como obstáculos para o coelho. é 
 
 <img width="1280" height="720" alt="Slide3" src="https://github.com/user-attachments/assets/ca92377d-7553-4b16-b8f3-b7756971eea6" />
 
