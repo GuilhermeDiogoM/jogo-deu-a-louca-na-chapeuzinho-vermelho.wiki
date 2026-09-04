@@ -15,19 +15,17 @@ physycs material
  O Directional Light será usado para iluminar o menu e os créditos. a câmera do jogador vai 
 ficar entre o ponto de luz e a tela, assim a iluminando por completo
 
-imagem
+<img width="1280" height="720" alt="Slide1" src="https://github.com/user-attachments/assets/65e260d2-e734-451a-9051-6b96a654125c" />
 
 ## Spótlight
  o Spot ligth sera usado uma vez na cena 2 como luz da lâmpada do cômodo na cena três abaixo
-das lamparinas do covil, dando uma impressão mais realista.
+das lamparinas do covil, proporcionando uma iluminação eficiente e realista.
 
-imagem
+<img width="1280" height="720" alt="Slide3" src="https://github.com/user-attachments/assets/924f9258-7c5d-402c-980f-a34dd1c3884b" />
 
 ## Point Light
  Abaixo do avatar o point light servira para destacar o coelho do cenário e não limitar a 
 visão do jogador pelos Spotlights
-
-imagem
 
 # Orientação a objetos:
   O jogo terá duas classes principais: Coelho(), o personagem controlado pelo jogador, e
@@ -39,3 +37,5 @@ métodos int trocarEstilo{}, Vector3 voltarMenu{} Vector3 irCréditos{}.
   Os atributos é métodos exclusivos do Coelho tem apenas por objetivo trocar a jogabilidade
 por animações em certos momentos e definir o tipo de jogabilidade que vai ser (ex: definir
 se as setas vão inclinar o coelho ou permitir que ele ande livremente pelo cenário).
+
+<img width="1280" height="720" alt="Slide6" src="https://github.com/user-attachments/assets/4ee64ad3-f7cd-4ab4-b348-dca4c2be03b0" />
