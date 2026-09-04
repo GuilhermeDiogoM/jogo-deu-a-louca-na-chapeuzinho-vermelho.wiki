@@ -3,9 +3,14 @@
  O botão esquerdo do mouse poderá ser utilizado para interagir com o menu principal e assim iniciar o jogo, além de poder ser usado para, em certos momentos, interagir com objetos e atacar.
 
 # CONCEITOS DE FÍSICA
-junção <br>
-colisão <br>
-physics material
+## Junção
+A junção será aplicada nas portas da casa de Chapeuzinho Vermelho, fazendo com que as duas portas funcionem de maneira conjunta. Dessa forma, ao interagir com uma delas, ambas serão acionadas e se abrirão simultaneamente para dentro da casa.
+
+## Colisão
+A colisão será aplicada principalmente durante os confrontos entre Boingo e os demais personagens. Serão utilizados componentes de colisão nos personagens e em seus ataques para identificar quando ocorre um contato entre eles ou algum objeto durante a cena.
+
+## Physics material 
+O Physics Material será aplicado a determinados objetos presentes no cenário para alterar seu comportamento durante as interações físicas. Um exemplo será a utilização de um material com maior elasticidade em objetos que possam ser atingidos por Boingo, fazendo com que eles ricocheteiem ao colidir com o personagem ou com outras superfícies.
 
 # RayCast
   Durante a fase no bondinho na terceira cena, o Raycast será incorporado na classe Bondinho, que existe apenas para essa finalidade,
