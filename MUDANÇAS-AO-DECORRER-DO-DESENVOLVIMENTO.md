@@ -1,4 +1,4 @@
-# Mudanças para o jogador
+# MUDANÇAS PARA O JOGADOR
 
 ## Gráficos
 Inicialmente, o jogo teria uma jogabilidade em 3D. Porém, devido a fatores internos, decidiu-se alterar a jogabilidade para 2D. Essa mudança se restringe à movimentação e ao design das personagens, enquanto o mapa do jogo permanece em 3D.
